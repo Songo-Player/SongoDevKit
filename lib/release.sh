@@ -140,6 +140,7 @@ songo_release_sources() {
         echo "$name: https://github.com/Songo-Player/$name ($(git -C "$dir" describe --always --dirty --abbrev=40 --exclude='*' 2>/dev/null || echo unversioned))"
     done
     echo "Songo-5-Themes: https://github.com/Songo-Player/Songo-5-Themes ($(git -C "$SONGO5_DIR/theme_dev" rev-parse HEAD 2>/dev/null || echo unversioned))"
+    echo "Songo-5-Plugins: https://github.com/Songo-Player/Songo-5-Plugins ($(git -C "$SONGO5_DIR/plugin_dev" rev-parse HEAD 2>/dev/null || echo unversioned))"
     echo "TagLib: https://github.com/taglib/taglib (3c917caf52b6d14bfb548d4dc27d8601815edbe2, in Songodot's thirdparty/taglib)"
     echo "FFmpeg: https://github.com/FFmpeg/FFmpeg (n8.1.2, a submodule of SongoBGPlayer)"
     echo "Mbed TLS: https://github.com/Mbed-TLS/mbedtls (v3.6.7, a submodule of SongoBGPlayer)"
